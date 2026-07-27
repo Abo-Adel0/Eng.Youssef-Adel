@@ -1,0 +1,10 @@
+{
+  "name": "Youssef Adel Portfolio",
+  "short_name": "YA Portfolio",
+  "description": "Full Stack Developer portfolio of Youssef Adel.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090d",
+  "theme_color": "#080b10",
+  "icons": []
+}

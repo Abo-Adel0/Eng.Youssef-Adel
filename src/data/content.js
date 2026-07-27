@@ -1,0 +1,42 @@
+export const content = {
+  en: {
+    nav: ['Home','About','Tech Stack','Why Me','Projects','Contact'],
+    heroEyebrow: "Hello, I'm", heroName: 'Youssef Adel', heroRole: 'Full Stack Developer',
+    heroText: 'I turn ideas into fast, reliable web products with a sharp visual identity and a structure built to grow. Every detail is shaped around clarity, performance, and a better experience for the people using it.',
+    viewProjects: 'View Projects', contactMe: 'Start a Project',
+    trust: [['20+','Technologies'],['100%','Responsive'],['Clean','Architecture']],
+    aboutTitle: 'Built for impact, not just appearance.',
+    aboutSubtitle: 'I combine product thinking, interface craft, backend logic, and dependable delivery in one complete workflow.',
+    aboutText: 'I am a Full Stack Developer who treats every website as a real product. I care about how it looks, how quickly it responds, how clearly the code is organized, and how confidently it can be maintained after launch.',
+    aboutPoints: ['Business-focused solutions','Responsive on every screen','Clear and maintainable code','Reliable deployment workflow'],
+    capabilities: [['Frontend Engineering','Interfaces that feel polished, intuitive, and fast.'],['Backend Integration','Secure APIs, authentication, data, and business logic.'],['Product Architecture','A clear structure that remains maintainable as the project grows.'],['Launch & Optimization','Deployment, performance checks, and practical final refinements.']],
+    aboutStats: [['Full Stack','End-to-end capability'],['20+','Modern technologies'],['100%','Responsive approach'],['One goal','A product that works']],
+    stackTitle: 'A modern stack for serious products.', stackSubtitle: 'The tools I use across interface design, application logic, data, deployment, and performance.',
+    whyTitle: 'Why clients can rely on my work.', whySubtitle: 'A practical development process built around clarity, quality, and long-term value.',
+    processTitle: 'From an idea to a dependable launch.', processText: 'Every stage has a clear purpose, so decisions remain focused and the final product is easier to use, maintain, and improve.',
+    processSteps: [['Understand','Define the goal, users, priorities, and success criteria.'],['Design','Shape the structure, interface direction, and user journey.'],['Build','Develop the frontend, backend, integrations, and responsive behavior.'],['Refine','Test, optimize, polish details, and prepare a reliable launch.']],
+    projectsTitle: 'Selected work, built with purpose.', projectsSubtitle: 'Three real projects that reflect how I approach structure, responsive design, usability, and dependable delivery.',
+    contactTitle: "Let's turn your idea into a real product.", contactText: 'Tell me what you are building, what problem it should solve, and what a successful result looks like. I will help shape it into a fast, professional, and scalable experience.',
+    directMessage: 'Send a direct message', footer: '© 2026 Youssef Adel. All Rights Reserved.'
+  },
+  ar: {
+    nav: ['الرئيسية','عني','التقنيات','لماذا أنا','المشاريع','تواصل معي'],
+    heroEyebrow: 'مرحبًا، أنا', heroName: 'يوسف عادل', heroRole: 'مطور ويب Full Stack',
+    heroText: 'أحوّل الأفكار إلى منتجات ويب سريعة وموثوقة، بهوية بصرية واضحة وبنية قابلة للتوسع. أهتم بكل تفصيلة؛ من سهولة الاستخدام إلى جودة الكود وسرعة الأداء.',
+    viewProjects: 'عرض المشاريع', contactMe: 'ابدأ مشروعك',
+    trust: [['+20','تقنية'],['100%','متجاوب'],['كود','منظم']],
+    aboutTitle: 'أبني مشروعًا يحقق نتيجة، وليس مجرد شكل جميل.',
+    aboutSubtitle: 'أجمع بين التفكير في المنتج وجودة الواجهة ومنطق الخلفية والتنفيذ الموثوق ضمن رحلة عمل واحدة متكاملة.',
+    aboutText: 'أنا مطور ويب متكامل أتعامل مع كل موقع باعتباره منتجًا حقيقيًا، لا مجموعة صفحات متفرقة. أهتم بجمال الواجهة وسرعة الاستجابة وتنظيم الكود، حتى يظل المشروع واضحًا وسهل التطوير بعد إطلاقه.',
+    aboutPoints: ['حلول مرتبطة بهدف المشروع','توافق كامل مع كل الشاشات','كود واضح وسهل الصيانة','نشر وتشغيل بصورة موثوقة'],
+    capabilities: [['تطوير الواجهات','واجهات سريعة ومريحة واحترافية في كل التفاصيل.'],['ربط الخلفية','واجهات API وتسجيل دخول وبيانات ومنطق عمل آمن.'],['بنية المنتج','تنظيم واضح يسهل صيانته وتوسيعه مع نمو المشروع.'],['الإطلاق والتحسين','نشر واختبارات أداء وتحسينات نهائية عملية.']],
+    aboutStats: [['Full Stack','تنفيذ متكامل'],['+20','تقنية حديثة'],['100%','توافق مع الشاشات'],['هدف واحد','منتج يعمل بكفاءة']],
+    stackTitle: 'تقنيات حديثة لبناء منتجات حقيقية.', stackSubtitle: 'الأدوات التي أستخدمها في تصميم الواجهات ومنطق التطبيقات وقواعد البيانات والنشر وتحسين الأداء.',
+    whyTitle: 'لماذا يمكن للعميل الاعتماد على شغلي؟', whySubtitle: 'طريقة عمل عملية تركز على الوضوح والجودة والقيمة طويلة المدى.',
+    processTitle: 'من الفكرة إلى إطلاق موثوق.', processText: 'كل مرحلة لها هدف واضح، حتى تظل القرارات مركزة ويكون المنتج النهائي أسهل في الاستخدام والصيانة والتطوير.',
+    processSteps: [['الفهم','تحديد الهدف والمستخدمين والأولويات ومعايير النجاح.'],['التصميم','تشكيل البنية واتجاه الواجهة ورحلة المستخدم.'],['التنفيذ','برمجة الواجهة والخلفية والربط والتوافق مع الشاشات.'],['التحسين','الاختبار وتحسين السرعة وصقل التفاصيل وتجهيز الإطلاق.']],
+    projectsTitle: 'أعمال مختارة بُنيت لهدف واضح.', projectsSubtitle: 'ثلاثة مشاريع حقيقية توضح أسلوبي في تنظيم المنتج وتصميم الواجهات المتجاوبة والاهتمام بسهولة الاستخدام وجودة التنفيذ.',
+    contactTitle: 'لنحوّل فكرتك إلى منتج حقيقي.', contactText: 'شاركني فكرتك والهدف الذي تريد الوصول إليه، وسأساعدك في بناء تجربة احترافية واضحة وسريعة وقابلة للتوسع.',
+    directMessage: 'أرسل رسالة مباشرة', footer: '© 2026 يوسف عادل. جميع الحقوق محفوظة.'
+  }
+};

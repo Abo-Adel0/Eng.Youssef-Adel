@@ -1,0 +1,2 @@
+import { useLanguage } from '../../context/LanguageContext.jsx';
+export default function LanguageSwitch(){const {language,setLanguage}=useLanguage();return <div className="language-switch" aria-label="Language switch"><button className={language==='en'?'active':''} onClick={()=>setLanguage('en')}>English</button><span>/</span><button className={language==='ar'?'active':''} onClick={()=>setLanguage('ar')}>العربية</button></div>}
