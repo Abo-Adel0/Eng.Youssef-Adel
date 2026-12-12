@@ -1,5 +1,23 @@
 export const projects = [
   {
+    id: 5, category: 'frontend',
+    type: { en: 'PERSONAL BRAND', ar: 'موقع شخصي' },
+    name: { en: 'Mahmoud Magdy', ar: 'محمود مجدي' },
+    description: { en: 'A one-page profile for the founder of Falcons Organization, tracing his journey through milestones and a photo gallery.', ar: 'موقع يعرض رحلة مؤسس فالكونز وإنجازاته ومعرض صوره في صفحة واحدة.' },
+    stack: ['Responsive design', 'Animation', 'Dark mode'],
+    image: `${import.meta.env.BASE_URL}projects/mahmoud.jpg`,
+    liveUrl: 'https://mahmoud-magdy.vercel.app/'
+  },
+  {
+    id: 6, category: 'fullstack',
+    type: { en: 'LEARNING PLATFORM', ar: 'منصة تعليمية' },
+    name: { en: '3AQRAB Academy', ar: 'أكاديمية عقرب' },
+    description: { en: 'Students can browse courses, watch lessons and join discussions. Instructors manage content and student access from a dashboard.', ar: 'يتصفح الطلاب الدورات ويتابعون الدروس والنقاشات، ويدير المدرسون المحتوى وصلاحيات الطلاب من لوحة التحكم.' },
+    stack: ['JavaScript', 'Node.js', 'Supabase'],
+    image: `${import.meta.env.BASE_URL}projects/academy.jpg`,
+    liveUrl: 'https://3aqrab-organization.vercel.app/'
+  },
+  {
     id: 1,
     category: 'fullstack',
     type: { en: 'EDUCATIONAL PLATFORM', ar: 'منصة تعليمية' },
@@ -10,8 +28,7 @@ export const projects = [
     },
     stack: ['HTML5', 'CSS3', 'JavaScript', 'React', 'Next.js', 'Node.js', 'Tailwind CSS'],
     image: `${import.meta.env.BASE_URL}projects/almobde3.jpg`,
-    liveUrl: 'https://almobd3.com',
-    featured: true
+    liveUrl: 'https://almobd3.com'
   },
   {
     id: 2,

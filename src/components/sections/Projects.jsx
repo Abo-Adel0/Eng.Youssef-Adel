@@ -1,35 +1,37 @@
+import { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
-import { motion } from 'framer-motion';
 import { useLanguage } from '../../context/LanguageContext.jsx';
 import { projects } from '../../data/projects.js';
 import SectionHeading from '../ui/SectionHeading.jsx';
 
+const filters = { all: 'All', fullstack: 'Platforms', frontend: 'Websites' };
+
 export default function Projects() {
   const { t, language } = useLanguage();
+  const [filter, setFilter] = useState('all');
+  const visible = projects.filter(p => filter === 'all' || p.category === filter);
   return <section id="projects" className="content-section section-shell">
     <SectionHeading title={t.projectsTitle} subtitle={t.projectsSubtitle} />
-    <motion.div layout className="projects-grid-v6">
-      {projects.map((project, index) => <motion.article
-        initial={{ opacity: 0, y: 24 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: .18 }}
-        transition={{ duration: .55, delay: index * .08 }}
-        className={`project-card-v6 ${project.featured ? 'featured' : ''}`}
-        key={project.id}
-      >
-        <a className="project-preview-v6 project-live-cover" href={project.liveUrl} target="_blank" rel="noreferrer" aria-label={`${language === 'ar' ? 'فتح المعاينة الحية لمشروع' : 'Open live demo for'} ${project.name[language]}`}>
-          <img src={project.image} alt={project.name[language]} loading="lazy" />
-          <div className="project-cover-shade" />
-          <span className="project-index">0{project.id}</span>
-          <span className="live-overlay">{language === 'ar' ? 'معاينة مباشرة' : 'Live Demo'} <ArrowUpRight size={18}/></span>
+    <div className="work-tabs" role="group" aria-label="Filter projects">
+      {Object.entries(filters).map(([key, label]) =>
+        <button key={key} aria-pressed={key === filter} onClick={() => setFilter(key)}>{label}</button>
+      )}
+    </div>
+    <div className="work-grid" data-filter={filter}>
+      {visible.map(project => <article className="work-card" key={project.id}>
+        <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+          <div className="work-screen">
+            <img src={project.image} alt="" loading="lazy" />
+          </div>
+          <div className="project-body-v6">
+            <div className="project-meta"><small>{project.type[language]}</small></div>
+            <h3>{project.name[language]}</h3>
+            <p>{project.description[language]}</p>
+            <div className="project-stack">{project.stack.map(item => <span key={item}>{item}</span>)}</div>
+            <strong>Visit website <ArrowUpRight size={16}/></strong>
+          </div>
         </a>
-        <div className="project-body-v6">
-          <div className="project-meta"><small>{project.type[language]}</small><span>{String(index + 1).padStart(2, '0')}</span></div>
-          <h3>{project.name[language]}</h3>
-          <p>{project.description[language]}</p>
-          <div className="project-stack">{project.stack.map(technology => <span key={technology}>{technology}</span>)}</div>
-        </div>
-      </motion.article>)}
-    </motion.div>
+      </article>)}
+    </div>
   </section>;
 }

@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence } from 'framer-motion';
 import { useCallback, useState } from 'react';
 import Loader from './components/ui/Loader.jsx';
 import Navbar from './components/layout/Navbar.jsx';
@@ -25,8 +25,7 @@ export default function App() {
     <div className="app" dir={direction}>
       <a className="skip-link" href="#main-content">{language === 'ar' ? 'انتقل إلى المحتوى' : 'Skip to content'}</a>
       <AnimatePresence mode="wait">{loading && <Loader key="loader" onComplete={finishLoading} />}</AnimatePresence>
-      {!loading && (
-        <motion.div className="site-reveal" initial={{ opacity: 0, y: 58 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .9, ease: [0.22, 1, 0.36, 1] }}>
+        <div className="site-reveal">
           <ScrollProgress />
           <CustomCursor />
           <BackgroundEffects />
@@ -42,8 +41,7 @@ export default function App() {
           </main>
           <Footer />
           <BackToTop />
-        </motion.div>
-      )}
+        </div>
     </div>
   );
 }

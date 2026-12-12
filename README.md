@@ -1,35 +1,27 @@
-# Youssef Adel Portfolio — v8 Final
+# Youssef Adel Portfolio V10
 
-A complete bilingual React + Vite portfolio featuring a premium dark interface, responsive layouts, smooth Framer Motion transitions, categorized technology and project sections, English/Arabic support with persistent language preference, accessible navigation, error recovery, SEO metadata, and deployment configuration for Netlify and Vercel.
+React and Vite portfolio with five project previews and a work experience panel in About.
 
 ## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-## Production build
+## Production
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Add the final projects
+For Vercel, use the Vite preset and the `dist` output directory.
 
-Edit `src/data/projects.js`. For each project, add:
+## Project gallery
 
-- `image`: image path such as `/images/project-name.webp`
-- `liveUrl`: the deployed project URL
+Edit `src/data/projects.js` and place screenshots in `public/projects/`. Each project has a live URL and a category. Use `frontend` for Websites and `fullstack` for Platforms. The first two projects share the first row on desktop.
 
-Place project images inside `public/images/`.
+## Employment
 
-## Add the CV later
-
-Place the PDF inside `public/`, then add a Resume link in `src/components/layout/Navbar.jsx` or the Hero section.
-
-## Deployment
-
-- Netlify: configuration is included in `netlify.toml`.
-- Vercel: SPA rewrites are included in `vercel.json`.
+The About section uses `src/components/sections/Experience.jsx`. The current role counts completed months since the reported tenure of two months on 12 December 2026. When that role ends, set its final month count and change `current` to `false`. The CV is a separate file at `public/cv/Youssef-Adel-CV.pdf`.

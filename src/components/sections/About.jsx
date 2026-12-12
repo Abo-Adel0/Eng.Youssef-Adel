@@ -1,3 +1,4 @@
+import Experience from './Experience.jsx';
 import { CheckCircle2, Code2, LayoutDashboard, Rocket, ServerCog } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext.jsx';
 import SectionHeading from '../ui/SectionHeading.jsx';
@@ -10,6 +11,7 @@ export default function About() {
   return (
     <section id="about" className="content-section section-shell">
       <SectionHeading title={t.aboutTitle} subtitle={t.aboutSubtitle} />
+      <Experience />
       <div className="about-layout">
         <Reveal className="about-card">
           <span className="section-number">01</span>

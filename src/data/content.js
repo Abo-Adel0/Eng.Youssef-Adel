@@ -15,7 +15,7 @@ export const content = {
     whyTitle: 'Why clients can rely on my work.', whySubtitle: 'A practical development process built around clarity, quality, and long-term value.',
     processTitle: 'From an idea to a dependable launch.', processText: 'Every stage has a clear purpose, so decisions remain focused and the final product is easier to use, maintain, and improve.',
     processSteps: [['Understand','Define the goal, users, priorities, and success criteria.'],['Design','Shape the structure, interface direction, and user journey.'],['Build','Develop the frontend, backend, integrations, and responsive behavior.'],['Refine','Test, optimize, polish details, and prepare a reliable launch.']],
-    projectsTitle: 'Selected work, built with purpose.', projectsSubtitle: 'Three real projects that reflect how I approach structure, responsive design, usability, and dependable delivery.',
+    projectsTitle: 'Selected work, built with purpose.', projectsSubtitle: 'Explore the learning platforms and personal websites I’ve built.',
     contactTitle: "Let's turn your idea into a real product.", contactText: 'Tell me what you are building, what problem it should solve, and what a successful result looks like. I will help shape it into a fast, professional, and scalable experience.',
     directMessage: 'Send a direct message', footer: '© 2026 Youssef Adel. All Rights Reserved.'
   },
@@ -35,7 +35,7 @@ export const content = {
     whyTitle: 'لماذا يمكن للعميل الاعتماد على شغلي؟', whySubtitle: 'طريقة عمل عملية تركز على الوضوح والجودة والقيمة طويلة المدى.',
     processTitle: 'من الفكرة إلى إطلاق موثوق.', processText: 'كل مرحلة لها هدف واضح، حتى تظل القرارات مركزة ويكون المنتج النهائي أسهل في الاستخدام والصيانة والتطوير.',
     processSteps: [['الفهم','تحديد الهدف والمستخدمين والأولويات ومعايير النجاح.'],['التصميم','تشكيل البنية واتجاه الواجهة ورحلة المستخدم.'],['التنفيذ','برمجة الواجهة والخلفية والربط والتوافق مع الشاشات.'],['التحسين','الاختبار وتحسين السرعة وصقل التفاصيل وتجهيز الإطلاق.']],
-    projectsTitle: 'أعمال مختارة بُنيت لهدف واضح.', projectsSubtitle: 'ثلاثة مشاريع حقيقية توضح أسلوبي في تنظيم المنتج وتصميم الواجهات المتجاوبة والاهتمام بسهولة الاستخدام وجودة التنفيذ.',
+    projectsTitle: 'أعمال مختارة بُنيت لهدف واضح.', projectsSubtitle: 'تصفّح المنصات التعليمية والمواقع الشخصية اللي طورتها.',
     contactTitle: 'لنحوّل فكرتك إلى منتج حقيقي.', contactText: 'شاركني فكرتك والهدف الذي تريد الوصول إليه، وسأساعدك في بناء تجربة احترافية واضحة وسريعة وقابلة للتوسع.',
     directMessage: 'أرسل رسالة مباشرة', footer: '© 2026 يوسف عادل. جميع الحقوق محفوظة.'
   }
