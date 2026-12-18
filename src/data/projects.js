@@ -1,5 +1,29 @@
 export const projects = [
   {
+    id: 7, category: 'store',
+    type: { en: 'E-COMMERCE', ar: 'متجر إلكتروني' },
+    name: { en: 'Frozen House', ar: 'فروزن هاوس' },
+    description: {
+      en: 'I built an Arabic storefront for Frozen House where shoppers browse frozen foods, adjust quantities in their cart and review the full order before sending it via WhatsApp.',
+      ar: 'طوّرت متجرًا عربيًا للأطعمة المجمّدة يتيح للعملاء تصفّح المنتجات وتعديل الكميات في السلة ومراجعة تفاصيل الطلب قبل إرساله عبر واتساب.'
+    },
+    stack: ['HTML5', 'CSS3', 'JavaScript', 'Node.js', 'Vercel'],
+    image: `${import.meta.env.BASE_URL}projects/frozen-house.jpg`,
+    liveUrl: 'https://frozen-house.vercel.app/'
+  },
+  {
+    id: 8, category: 'bot',
+    type: { en: 'TELEGRAM SUPPORT BOT', ar: 'بوت دعم على تيليجرام' },
+    name: { en: 'VOLT Trade Funding', ar: 'بوت دعم VOLT Trade Funding' },
+    description: {
+      en: 'I built a Telegram bot that answers common questions in Arabic and English. When a customer needs an agent, the bot opens a ticket with the conversation history so they can pick up where the chat left off.',
+      ar: 'طوّرت بوتًا على تيليجرام يجيب عن الأسئلة الشائعة بالعربية والإنجليزية. وعندما يحتاج العميل إلى موظف دعم، يفتح البوت تذكرة تتضمن سجل المحادثة ليواصل الموظف المساعدة دون أن يضطر العميل إلى تكرار سؤاله.'
+    },
+    stack: ['Python', 'aiogram', 'Telegram Bot API'],
+    image: `${import.meta.env.BASE_URL}projects/volt.png`,
+    liveUrl: 'https://t.me/Volt_Trader_Funding_Bot'
+  },
+  {
     id: 5, category: 'frontend',
     type: { en: 'PERSONAL BRAND', ar: 'موقع شخصي' },
     name: { en: 'Mahmoud Magdy', ar: 'محمود مجدي' },

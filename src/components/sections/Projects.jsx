@@ -4,7 +4,7 @@ import { useLanguage } from '../../context/LanguageContext.jsx';
 import { projects } from '../../data/projects.js';
 import SectionHeading from '../ui/SectionHeading.jsx';
 
-const filters = { all: 'All', fullstack: 'Platforms', frontend: 'Websites' };
+const filters = { all: 'All', fullstack: 'Platforms', frontend: 'Websites', store: 'E-commerce', bot: 'Bots' };
 
 export default function Projects() {
   const { t, language } = useLanguage();
@@ -20,7 +20,7 @@ export default function Projects() {
     <div className="work-grid" data-filter={filter}>
       {visible.map(project => <article className="work-card" key={project.id}>
         <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-          <div className="work-screen">
+          <div className={project.category === "bot" ? "work-screen bot-screen" : "work-screen"}>
             <img src={project.image} alt="" loading="lazy" />
           </div>
           <div className="project-body-v6">
@@ -28,7 +28,7 @@ export default function Projects() {
             <h3>{project.name[language]}</h3>
             <p>{project.description[language]}</p>
             <div className="project-stack">{project.stack.map(item => <span key={item}>{item}</span>)}</div>
-            <strong>Visit website <ArrowUpRight size={16}/></strong>
+            <strong>{project.category === "bot" ? "Open in Telegram" : "Visit website"} <ArrowUpRight size={16}/></strong>
           </div>
         </a>
       </article>)}

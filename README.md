@@ -1,6 +1,6 @@
-# Youssef Adel Portfolio V10
+# Youssef Adel Portfolio V11
 
-React and Vite portfolio with five project previews and a work experience panel in About.
+React and Vite portfolio with seven project previews and a work experience panel in About.
 
 ## Run locally
 
@@ -20,7 +20,7 @@ For Vercel, use the Vite preset and the `dist` output directory.
 
 ## Project gallery
 
-Edit `src/data/projects.js` and place screenshots in `public/projects/`. Each project has a live URL and a category. Use `frontend` for Websites and `fullstack` for Platforms. The first two projects share the first row on desktop.
+Edit `src/data/projects.js` and place screenshots in `public/projects/`. Each project has a live URL and a category. Use `frontend` for Websites and `fullstack` for Platforms. Use `store` for E-commerce. Use `bot` for Telegram bots. Desktop rows contain 2, 2 and 3 projects.
 
 ## Employment
 

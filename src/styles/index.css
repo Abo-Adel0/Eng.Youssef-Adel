@@ -412,7 +412,9 @@ body.menu-open{overflow:hidden}
   transition: border-color .22s;
 }
 @media(min-width:921px) {
-  .work-grid[data-filter="all"] .work-card:nth-child(-n+2),
+  .work-grid[data-filter="all"] .work-card:nth-child(-n+4),
+  .work-grid[data-filter="bot"] .work-card,
+  .work-grid[data-filter="store"] .work-card,
   .work-grid[data-filter="fullstack"] .work-card {
     flex-basis: calc((100% - 20px) / 2);
   }
@@ -479,3 +481,11 @@ body.menu-open{overflow:hidden}
   .experience-list {grid-template-columns:1fr;gap:20px}
   .experience-list li + li {border:0;border-top:1px solid var(--line);padding:20px 0 0}
 }
+
+.work-screen.bot-screen {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1900 / 914;
+  background: radial-gradient(ellipse at 50% 40%, #073437 0%, #021315 47%, #010608 95%);
+}
+.work-screen.bot-screen img { width: min(31%,152px); height: auto; }
